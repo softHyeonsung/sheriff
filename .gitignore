@@ -62,3 +62,6 @@ supabase/.admin_dongs.sql
 mobile/scripts/cats-preview.png
 mobile/scripts/cats-preview/
 mobile/scripts/__pycache__/
+
+# Claude 작업용 이미지
+Claude outputs/
